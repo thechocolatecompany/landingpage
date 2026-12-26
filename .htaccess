@@ -1,0 +1,3 @@
+ErrorDocument 404 /404.html
+RedirectMatch 301 ^/team\.html$ /story.html
+RedirectMatch 301 ^/behind-the-craft\.html$ /craft.html
