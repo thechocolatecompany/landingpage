@@ -332,6 +332,12 @@ h3 { font-size: 21px; }
 .line-art { min-height: 440px; }
 .line-art img { width: 88%; }
 
+/* Drawings follow the theme */
+.only-light, [data-theme="light"] .only-dark { display: none; }
+[data-theme="light"] .only-light { display: block; }
+[data-theme="light"] :is(.gift, .closer-art, .line-art) { background: radial-gradient(circle at 50% 42%, #f7dda6, #f1e6d0 72%); }
+[data-theme="light"] :is(.gift, .closer-art, .line-art) > img { filter: brightness(.5) saturate(1.3); }
+
 /* Corporate gifting */
 .corp-hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(36px, 5vw, 76px); align-items: center; padding-top: clamp(40px, 5vw, 68px); padding-bottom: clamp(44px, 6vw, 72px); }
 .corp-hero h1 { font-size: clamp(34px, 4.6vw, 58px); }
