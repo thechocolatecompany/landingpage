@@ -504,3 +504,11 @@ footer li a[aria-current] { color: var(--text); }
   .closer-art { padding: 34px 20px; }
   .foot-base .social { margin-right: 0; }
 }
+
+/* Corporate: the office, lit up, with the visitor's company on the roof */
+.office { position: relative; container-type: inline-size; }
+.office img { width: 100%; height: auto; }
+.sign { position: absolute; left: 20%; top: 6.5%; width: 60%; height: 12%; display: grid; place-content: center; text-align: center; color: #f0d28a; }
+.sign small { font-size: clamp(13px, 3.4cqw, 17px); font-style: italic; line-height: 1.15; }
+.sign strong { font: 500 clamp(14px, 4.3cqw, 22px)/1 var(--display); overflow-wrap: anywhere; }
+[data-theme="light"] .sign { color: #4a3208; }
