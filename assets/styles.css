@@ -419,6 +419,8 @@ h3 { font-size: 21px; }
 /* Contact */
 .contact { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 6vw, 84px); align-items: center; padding-top: clamp(40px, 5vw, 68px); padding-bottom: var(--gap); }
 .contact h1 { font-size: clamp(34px, 4.4vw, 56px); }
+.contact h1.kicker { font: inherit; text-wrap: pretty; }
+.contact-line { font-family: var(--display); font-size: clamp(34px, 4.4vw, 56px); line-height: 1.12; text-wrap: balance; }
 .big-number { display: inline-flex; align-items: center; gap: 16px; margin-top: 28px; padding: 16px 26px; background: var(--btn-bg); color: var(--btn-text); font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2; transition: background-color .2s; }
 .big-number:hover { background: var(--btn-hover); }
 .big-number svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
