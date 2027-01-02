@@ -514,3 +514,11 @@ footer li a[aria-current] { color: var(--text); }
 .sign small { font-size: clamp(13px, 3.4cqw, 17px); font-style: italic; line-height: 1.15; }
 .sign strong { font: 500 clamp(14px, 4.3cqw, 22px)/1 var(--display); overflow-wrap: anywhere; }
 [data-theme="light"] .sign { color: #4a3208; }
+
+/* A page for each chocolate */
+.split.chocolate { padding-top: clamp(28px, 4vw, 56px); }
+.chocolate .desc { margin-top: 20px; }
+.chocolate .specs { margin: 36px 0 20px; }
+.crumbs { margin-bottom: 28px; font-size: 16px; color: var(--text-dim); }
+.crumbs a { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 901px) { .chocolate .photo { position: sticky; top: 110px; } }
